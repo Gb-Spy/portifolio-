@@ -24,7 +24,7 @@ export default function About() {
         <dl>
           <div>
             <dt>Formação</dt>
-            <dd><strong>Engenharia de Software</strong><br />Centro Universitário Ceuma (UNICEUMA)<br />3º período em 2026</dd>
+            <dd><strong>Engenharia de Software</strong><br />Centro Universitário Ceuma (UNICEUMA)<br />2º período em 2026</dd>
           </div>
           <div>
             <dt>Idiomas</dt>
