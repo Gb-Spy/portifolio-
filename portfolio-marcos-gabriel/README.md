@@ -51,9 +51,9 @@ A consulta usa a [tabela 4714 do IBGE](https://sidra.ibge.gov.br/tabela/4714), v
 
 ## Publicação na Vercel
 
-O endereço de produção será definido na conta do Marcos no momento da publicação. Importe o repositório dele na Vercel com o preset **Vite**. O arquivo `vercel.json` configura o fallback da SPA, que entrega `index.html` ao abrir uma rota diretamente. A URL solicitada continua no navegador e o React Router renderiza a página correspondente. [Configuração de Vite na Vercel](https://vercel.com/docs/frameworks/frontend/vite)
+[Visitar o portfólio publicado na Vercel](https://portfolio-marcos-gabriel.vercel.app/). O deploy de produção usa o preset **Vite**. O arquivo `vercel.json` configura o fallback da SPA, que entrega `index.html` ao abrir uma rota diretamente. A URL solicitada continua no navegador e o React Router renderiza a página correspondente. [Configuração de Vite na Vercel](https://vercel.com/docs/frameworks/frontend/vite)
 
-Depois de publicar, adicione o endereço público nesta seção e confira diretamente `/sobre` e `/projetos/evereste`. Teste também o tema, os filtros e a consulta ao IBGE. No AVA, inclua o GitHub no Entregável 7 e os links do GitHub e da Vercel no Entregável 8.
+As rotas `/sobre` e `/projetos/evereste` foram verificadas diretamente em produção, junto com o tema persistente, os filtros, a ampliação das imagens e a consulta ao IBGE. No AVA, inclua o GitHub no Entregável 7 e os links do GitHub e da Vercel no Entregável 8.
 
 ## Reflexão do Entregável 7
 
